@@ -1,0 +1,5 @@
+algorithm,avg_distance,min_distance,max_distance,std_distance,avg_time_s,feasibility_pct
+Enhanced Hybrid,273.12,154.63,460.91,107.87,3.6,100.0
+Tabu Search,348.79,206.86,619.33,135.9,11.07,100.0
+Simulated Annealing,360.44,222.75,619.33,133.44,23.92,100.0
+Solomon I1,360.83,222.75,619.33,133.21,0.64,100.0
